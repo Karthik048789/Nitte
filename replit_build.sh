@@ -1,18 +1,12 @@
 #!/bin/bash
 set -e
 
-echo "📦 Installing Python dependencies..."
-cd server
-pip install -r requirements.txt --quiet
-cd ..
+# Replit-optimized build script
+echo "🚀 Starting Replit deployment..."
 
-echo "📦 Installing frontend dependencies..."
-cd client
-npm ci --legacy-peer-deps
-echo "🏗️  Building frontend..."
-npm run build
-cd ..
+echo "📦 Installing Python dependencies (Replit-optimized)..."
+pip install -r requirements-replit.txt --no-cache-dir --quiet
 
-echo "✅ Build complete! Starting server..."
+echo "✅ Dependencies installed! Starting FastAPI server..."
 cd server
 exec uvicorn app.main:app --host 0.0.0.0 --port 8000

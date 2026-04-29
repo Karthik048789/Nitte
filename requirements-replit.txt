@@ -1,0 +1,16 @@
+fastapi==0.111.0
+uvicorn[standard]==0.30.1
+python-multipart==0.0.9
+certifi>=2024.8.30
+python-dotenv==1.0.0
+
+numpy==1.26.4
+# opencv-python-headless==4.9.0.80
+# Replit Note: OpenCV commented out - install from system if needed
+
+# PyTorch - use pre-built wheel for faster installation
+# Uncomment for GPU if available: torch>=2.9.0,<2.12.0
+# For CPU-only (faster on Replit):
+torch>=2.0.0,<2.12.0 --index-url https://download.pytorch.org/whl/cpu
+
+Pillow>=10.0.0
