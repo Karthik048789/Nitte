@@ -1,0 +1,29 @@
+run = "bash replit_build.sh"
+entrypoint = "server/app/main.py"
+
+[env]
+PYTHONUNBUFFERED = "1"
+PORT = "8000"
+
+[nix]
+channel = "stable-23_05"
+
+[packager]
+language = "python310"
+
+[packager.features]
+packageSearch = true
+guessImports = true
+
+[unitTest]
+language = "python3"
+
+[languages.python3]
+pattern = "**/*.py"
+syntax = "python"
+tabSize = 4
+
+[[ports]]
+localPort = 8000
+externalPort = 80
+exposeToInternet = true
