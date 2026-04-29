@@ -2,7 +2,7 @@ import { BrowserRouter, Routes, Route } from 'react-router-dom'
 import { Toaster } from 'react-hot-toast'
 import { QueryClientProvider } from '@tanstack/react-query'
 import { queryClient } from './api/queryClient.js'
-import Dashboard from './components/Dashboard/Dashboard.jsx'
+import Dashboard from './components/layout/Dashboard.jsx'
 
 export default function App() {
   return (

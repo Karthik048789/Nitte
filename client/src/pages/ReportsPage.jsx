@@ -2,7 +2,7 @@ import { useState } from 'react'
 import { PDFDocument, rgb, StandardFonts } from 'pdf-lib'
 import toast from 'react-hot-toast'
 import { useQuery } from '@tanstack/react-query'
-import RequireRole from '../components/Auth/RequireRole.jsx'
+import RequireRole from '../components/common/RequireRole.jsx'
 import { getTimeseries, getFacilities } from '../api/client.js'
 
 function ReportsDashboard() {

@@ -3,7 +3,7 @@ import { motion } from 'framer-motion'
 import { useQuery } from '@tanstack/react-query'
 import Map, { Marker, Popup } from 'react-map-gl/maplibre'
 import 'maplibre-gl/dist/maplibre-gl.css'
-import useStore from '../store/useStore.js'
+import useStore from '../context/useStore.js'
 import { getTimeseries, getFacilities } from '../api/client.js'
 import { EmissionAreaChart } from '../components/Charts/EmissionChart.jsx'
 

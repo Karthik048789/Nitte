@@ -2,7 +2,7 @@ import { useRef, useEffect, useState, useMemo } from 'react'
 import { Canvas, useFrame, useThree, extend } from '@react-three/fiber'
 import { OrbitControls, Stars, Html, useTexture } from '@react-three/drei'
 import * as THREE from 'three'
-import useStore from '../../store/useStore.js'
+import useStore from '../../context/useStore.js'
 
 // ── Atmosphere shader (Fresnel glow) ────────────────────────────────────────
 const AtmosphereVert = /* glsl */`

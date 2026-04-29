@@ -1,5 +1,5 @@
 import { useMemo, useState, useCallback } from 'react'
-import useStore from '../../store/useStore.js'
+import useStore from '../../context/useStore.js'
 
 // Lazy load deck.gl to avoid SSR/Vite issues
 let DeckGL, ScatterplotLayer, HeatmapLayer, PolygonLayer, Map, deck

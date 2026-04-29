@@ -3,7 +3,7 @@ import { Link } from 'react-router-dom'
 import { useQuery } from '@tanstack/react-query'
 import { AlertTriangle, Activity, MapPin, Clock, X } from 'lucide-react'
 import { AreaChart, Area, ResponsiveContainer, YAxis } from 'recharts'
-import { getFacilities, getTopPolluters, getAlerts, getHeatmap, getTimeseries } from '../../api/client.js'
+import { getFacilities, getTopPolluters, getAlerts, getHeatmap, getTimeseries } from '../api/client.js'
 
 export default function HomeDashboard() {
   const [alertDismissed, setAlertDismissed] = useState(false)

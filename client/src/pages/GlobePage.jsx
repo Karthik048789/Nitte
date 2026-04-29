@@ -1,10 +1,10 @@
 import { useState, Suspense, useEffect } from 'react'
 import { useQuery } from '@tanstack/react-query'
-import Globe from '../components/Globe/Globe.jsx'
-import MapLibreView from '../components/Map/MapLibreView.jsx'
-import AlertPanel from '../components/Alerts/AlertPanel.jsx'
-import { GlobalTrendChart } from '../components/Charts/EmissionChart.jsx'
-import useStore from '../store/useStore.js'
+import Globe from '../components/maps/Globe.jsx'
+import MapLibreView from '../components/maps/MapLibreView.jsx'
+import AlertPanel from '../components/common/AlertPanel.jsx'
+import { GlobalTrendChart } from '../components/charts/EmissionChart.jsx'
+import useStore from '../context/useStore.js'
 import { getGlobalTimeseries, getHeatmap, getTopPolluters } from '../api/client.js'
 
 export default function GlobePage() {

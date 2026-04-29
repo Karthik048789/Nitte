@@ -3,7 +3,7 @@ import { motion, AnimatePresence } from 'framer-motion'
 import { formatDistanceToNow } from 'date-fns'
 import { useQuery, useMutation, useQueryClient } from '@tanstack/react-query'
 import toast from 'react-hot-toast'
-import useStore from '../store/useStore.js'
+import useStore from '../context/useStore.js'
 import { getAlerts } from '../api/client.js'
 
 const SEV_ORDER = { CRITICAL: 0, HIGH: 1, MEDIUM: 2 }

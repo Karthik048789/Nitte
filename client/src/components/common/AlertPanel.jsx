@@ -1,7 +1,7 @@
 import { motion, AnimatePresence } from 'framer-motion'
 import { formatDistanceToNow } from 'date-fns'
 import { useQuery } from '@tanstack/react-query'
-import useStore from '../../store/useStore.js'
+import useStore from '../../context/useStore.js'
 import { getAlerts } from '../../api/client.js'
 
 function severityClass(s) {
